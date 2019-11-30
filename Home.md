@@ -1,0 +1,2 @@
+Welcome to the Sattar wiki!
+ggggggggggggggggggggggggggggggggggggg
